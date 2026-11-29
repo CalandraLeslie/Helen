@@ -259,3 +259,5 @@ ul.icons li { display: block; margin: 0; padding: 0; }
 .card figure.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; }
 .card figure.pair { align-items: start; }
 .card figure.pair img { height: auto; }
+
+.prose figure.under.pair { max-width: 30rem; display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; align-items: start; }
