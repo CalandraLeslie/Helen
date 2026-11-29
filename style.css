@@ -257,4 +257,5 @@ ul.icons, .foot-grid ul.icons, .prose ul.icons { display: flex !important; flex-
 ul.icons li { display: block; margin: 0; padding: 0; }
 .prose figure.under.middle { margin-inline: auto; }
 .card figure.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; }
-.card figure.pair img { height: 100%; object-fit: cover; }
+.card figure.pair { align-items: start; }
+.card figure.pair img { height: auto; }
